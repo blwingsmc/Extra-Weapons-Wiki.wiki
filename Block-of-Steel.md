@@ -39,4 +39,3 @@ A **block of steel block** is a somewhat valuable metal block, crafted from nine
 ### **Ingredients(s)**
 * Block of Iron (x1)
 * Block of Coal (x1)
-> **Shapeless** > Yes
