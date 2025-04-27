@@ -25,6 +25,7 @@ A **steel block** is a crafted block made from nine steel ingots. It is a hard b
 
 ## **Crafting**
 ![steel_block_crafting](https://github.com/user-attachments/assets/0927b375-8717-42e2-ab13-94b65896e402)
+
 **Ingredient(s)**
 * Steel Ingot (9)
 
