@@ -26,14 +26,14 @@ A **block of steel block** is a somewhat valuable metal block, crafted from nine
 
 
 ## **Crafting**
-![steel_block_crafting1](https://github.com/user-attachments/assets/f3807cda-c373-4c1d-897c-9e033abe5799)
+![steel_block_crafting1](https://github.com/user-attachments/assets/dd972a22-1ccb-4968-8a52-5d7ead7ef0ef)
 > **Shapeless** > Yes
 
 ### **Ingredient(s)**
 * Steel Ingot (x9)
 
 
-![steel_block_crafting2](https://github.com/user-attachments/assets/66375e3c-3065-4b70-988d-4c954f41a728)
+![steel_block_crafting2](https://github.com/user-attachments/assets/25534957-2387-4a3f-813b-32a75ea0aa9a)
 > **Shapeless** > Yes
 
 ### **Ingredients(s)**
