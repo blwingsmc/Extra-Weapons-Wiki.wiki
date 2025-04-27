@@ -1,5 +1,5 @@
 
-A **steel block** is a somewhat valuable metal block, crafted from nine steel ingots or one block of iron and one block of coal.
+A **block of steel block** is a somewhat valuable metal block, crafted from nine steel ingots or one block of iron and one block of coal.
 
 ![steel_block_image](https://github.com/user-attachments/assets/3598a97d-4f41-4aed-a786-8bb76da15fec)
 > **Renewable** > Yes
