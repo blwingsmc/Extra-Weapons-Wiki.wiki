@@ -34,6 +34,12 @@ It is used primarily as a sturdy building block for bases; a weaker alternative 
 * Steel Ingot (x9)
 
 
+
+
+
+
+
+
 ![steel_block_crafting2](https://github.com/user-attachments/assets/25534957-2387-4a3f-813b-32a75ea0aa9a)
 > **Shapeless** > Yes
 
