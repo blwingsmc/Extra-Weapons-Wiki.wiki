@@ -1,6 +1,6 @@
 
 A **block of steel** is a somewhat valuable metal block, crafted from nine steel ingots or one block of iron and one block of coal.
-It is used primarily as a sturdy building block for bases as a weaker alternative to obsidian.
+It is used primarily as a sturdy building block for bases; a weaker alternative to obsidian.
 
 ![steel_block_image](https://github.com/user-attachments/assets/3598a97d-4f41-4aed-a786-8bb76da15fec)
 > **Renewable** > Yes
