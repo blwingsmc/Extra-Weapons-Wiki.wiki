@@ -35,3 +35,4 @@
 * Block of Magisteel
 * Ruby Ore
 * Deepslate Ruby Ore
+* TNT Crystal
