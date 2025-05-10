@@ -11,7 +11,7 @@ It is used primarily as a sturdy building block for bases; a weaker alternative 
 
 > **Blast Resistance** > 15
 
-> **Hardness** > 6
+> **Hardness** > 50
 
 > **Sound** > Metal
 
