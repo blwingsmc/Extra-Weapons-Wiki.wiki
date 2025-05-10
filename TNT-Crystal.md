@@ -6,36 +6,30 @@ A **TNT Crystal** is a just like TNT except it explodes instantly.
 
 > **Stackable** > Yes (64)
 
-> **Tool** > Iron Pickaxe (2)
+> **Tool** > Any Tool (0)
 
-> **Blast Resistance** > 15
+> **Blast Resistance** > 0
 
-> **Hardness** > 50
+> **Hardness** > 0
 
-> **Sound** > Metal
+> **Sound** > GRASS
 
 > **Luminous** > No
 
 > **Transparent** > No
 
-> **Flammable** > No
+> **Flammable** > Yes
 
-> **Catches Fire from Lava** > No
+> **Catches Fire from Lava** > Yes
 
-> **Mod_ID** > extraweapons:steel_block
+> **Mod_ID** > extraweapons:tnt_crystal
 
 
 ## **Crafting**
-![steel_block_crafting1](https://github.com/user-attachments/assets/dd972a22-1ccb-4968-8a52-5d7ead7ef0ef)
-> **Shapeless** > Yes
+![tnt_crystal_crafting](https://github.com/user-attachments/assets/4f711a9f-c0cb-4b56-aa4b-f2040798ff67)
+> **Shapeless** > No
 
 ### **Ingredient(s)**
-* Steel Ingot (x9)
-
-
-![steel_block_crafting2](https://github.com/user-attachments/assets/25534957-2387-4a3f-813b-32a75ea0aa9a)
-> **Shapeless** > Yes
-
-### **Ingredients(s)**
-* Block of Iron (x1)
-* Block of Coal (x1)
+* Quartz (x4)
+* Redstone (x4)
+* TNT (x1)
