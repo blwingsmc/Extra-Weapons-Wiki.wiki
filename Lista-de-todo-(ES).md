@@ -31,4 +31,8 @@
 * Bloque de tinte blanco
 * Bloque de tinte negro
 * Bloque de limo rojo
+* Bloque de acero
+* Bloque de mágico acero
+* Mineral de rubí
+* Mineral de rubí de pizarra profunda
 * Cristal TNT
