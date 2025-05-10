@@ -1,5 +1,5 @@
 
-A **TNT Crystal** is a just like TNT except it explodes instantly.
+A **TNT Crystal** is just like TNT except it explodes instantly.
 
 ![tnt_crystal](https://github.com/user-attachments/assets/f476640b-8d39-488b-8e37-4d1dc34ae485)
 > **Renewable** > Yes
