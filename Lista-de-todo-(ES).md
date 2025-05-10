@@ -31,3 +31,4 @@
 * Bloque de tinte blanco
 * Bloque de tinte negro
 * Bloque de limo rojo
+* Cristal TNT
