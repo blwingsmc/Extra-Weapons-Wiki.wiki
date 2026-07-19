@@ -37,6 +37,6 @@ It is used primarily as a sturdy building block for bases; a weaker alternative 
 ![steel_block_crafting2](https://github.com/user-attachments/assets/25534957-2387-4a3f-813b-32a75ea0aa9a)
 > **Shapeless** > Yes
 
-### **Ingredients(s)**
+### **Ingredient(s)**
 * Block of Iron (x1)
 * Block of Coal (x1)
