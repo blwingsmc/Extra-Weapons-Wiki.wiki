@@ -26,7 +26,7 @@
 
 
 ## **Crafting**
-<img width="290" height="135" alt="super_tnt_recipe" src="https://github.com/user-attachments/assets/71e78726-5d2d-4843-b7b2-b34c6d470d47" />
+<img width="580" height="270" alt="super_tnt_recipe" src="https://github.com/user-attachments/assets/71e78726-5d2d-4843-b7b2-b34c6d470d47" />
 
 > **Shapeless** > No
 
