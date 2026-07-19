@@ -26,12 +26,11 @@
 
 
 ## **Crafting**
-![tnt_crystal_crafting](https://github.com/user-attachments/assets/4f711a9f-c0cb-4b56-aa4b-f2040798ff67)
+<img width="290" height="135" alt="super_tnt_recipe" src="https://github.com/user-attachments/assets/71e78726-5d2d-4843-b7b2-b34c6d470d47" />
 > **Shapeless** > No
 
 ### **Ingredient(s)**
 * Enderite Dust (x4)
 * Redstone Block (x1)
-* Ruby (x1)
-* Sapphire (x1)
+* Ruby (x2)
 * TNT (x2)
