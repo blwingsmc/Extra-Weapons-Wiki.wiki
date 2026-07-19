@@ -1,8 +1,8 @@
 
-A **TNT Crystal** is just like TNT except it explodes instantly.
+**Super TNT** is a type of TNT that has a 4x blast radius, can destroy lava/water, and explodes instantly.
 
 ![tnt_crystal](https://github.com/user-attachments/assets/f476640b-8d39-488b-8e37-4d1dc34ae485)
-> **Renewable** > Yes
+> **Renewable** > No
 
 > **Stackable** > Yes (64)
 
@@ -22,7 +22,7 @@ A **TNT Crystal** is just like TNT except it explodes instantly.
 
 > **Catches Fire from Lava** > Yes
 
-> **Mod_ID** > extraweapons:tnt_crystal
+> **Mod_ID** > extraweapons:super_tnt
 
 
 ## **Crafting**
@@ -30,6 +30,8 @@ A **TNT Crystal** is just like TNT except it explodes instantly.
 > **Shapeless** > No
 
 ### **Ingredient(s)**
-* Quartz (x4)
-* Redstone (x4)
-* TNT (x1)
+* Enderite Dust (x4)
+* Redstone Block (x1)
+* Ruby (x1)
+* Sapphire (x1)
+* TNT (x2)
