@@ -1,7 +1,7 @@
 
 A **block of magisteel** is a valuable metal block, crafted from nine magisteel ingots. It can be used as a colorful light source or a way to store many magisteel ingots.
 
-<img width="980" height="1050" alt="manasteel_block" src="https://github.com/user-attachments/assets/4c710590-e61c-4f4d-9ecc-2b20ef06fe4e" />
+<img width="490" height="525" alt="manasteel_block" src="https://github.com/user-attachments/assets/4c710590-e61c-4f4d-9ecc-2b20ef06fe4e" />
 > **Renewable** > No
 
 > **Stackable** > Yes (64)
