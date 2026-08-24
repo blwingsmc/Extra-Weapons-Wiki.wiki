@@ -28,7 +28,7 @@ A **block of manasteel** is a valuable metal block, crafted from nine pieces of 
 
 
 ## **Crafting**
-![magisteel_block_recipe](https://github.com/user-attachments/assets/35a8623e-7fdc-4569-b187-dcfb6a87f42f)
+<img width="233" height="109" alt="manasteel_recipe_1" src="https://github.com/user-attachments/assets/80cf8b05-18ac-4455-acb4-14756f4a55b2" />
 > **Shapeless** > Yes
 
 ### **Ingredient(s)**
