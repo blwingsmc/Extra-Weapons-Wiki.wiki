@@ -1,5 +1,5 @@
 
-A **block of magisteel** is a valuable metal block, crafted from nine magisteel ingots. It can be used as a colorful light source or a way to store many magisteel ingots.
+A **block of manasteel** is a valuable metal block, crafted from nine pieces of manasteel alloy or 1 magisteel block and 1 diamond block. It can be used as a colorful light source or a way to store many manateel ingots.
 
 <img width="447" height="461" alt="image" src="https://github.com/user-attachments/assets/6310180d-a72c-4554-852a-83ca9f49a4b5" />
 
@@ -8,11 +8,11 @@ A **block of magisteel** is a valuable metal block, crafted from nine magisteel 
 
 > **Stackable** > Yes (64)
 
-> **Tool** > Iron Pickaxe (2)
+> **Tool** > Diamond Pickaxe (3)
 
-> **Blast Resistance** > 6
+> **Blast Resistance** > 12
 
-> **Hardness** > 5
+> **Hardness** > 10
 
 > **Sound** > Amethyst Block
 
@@ -24,7 +24,7 @@ A **block of magisteel** is a valuable metal block, crafted from nine magisteel 
 
 > **Catches Fire from Lava** > No
 
-> **Mod_ID** > extraweapons:magisteel_block
+> **Mod_ID** > extraweapons:manasteel_block
 
 
 ## **Crafting**
@@ -32,5 +32,5 @@ A **block of magisteel** is a valuable metal block, crafted from nine magisteel 
 > **Shapeless** > Yes
 
 ### **Ingredient(s)**
-* Magisteel Ingot (x9)
+* Manasteel Ingot (x9)
 
