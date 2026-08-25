@@ -1,8 +1,7 @@
 
 A **block of manasteel** is a valuable metal block, crafted from nine pieces of manasteel alloy or 1 magisteel block and 1 diamond block. It can be used as a colorful light source or a way to store many pieces manasteel alloys.
 
-<img width="447" height="461" alt="image" src="https://github.com/user-attachments/assets/6310180d-a72c-4554-852a-83ca9f49a4b5" />
-
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6310180d-a72c-4554-852a-83ca9f49a4b5" />
 
 > **Renewable** > No
 
